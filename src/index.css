@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: theme('fontFamily.body');
+  }
+  body {
+    @apply bg-ina-light text-ina-brown;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl sm:text-4xl font-heading font-semibold mb-4 text-ina-brown dark:text-ina-cream;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full border border-ina-terracotta/40 bg-ina-light-alt/70 px-3 py-1 text-xs font-medium text-ina-brown/80 dark:bg-ina-deep dark:text-ina-cream/80;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-ina-terracotta px-5 py-2.5 text-sm font-semibold text-ina-cream shadow-md shadow-ina-terracotta/40 hover:bg-ina-brown-soft transition-colors;
+  }
+
+  .card {
+    @apply rounded-3xl bg-ina-cream/90 dark:bg-ina-deep/90 shadow-card overflow-hidden border border-ina-brown/10;
+  }
+}
+
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
